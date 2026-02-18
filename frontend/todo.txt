@@ -1,0 +1,38 @@
+http://127.0.0.1:8000/auth/login
+
+
+{
+  "username": "hod",
+  "password": "admin"
+}
+
+response
+===========
+success
+========
+{
+  "user_id": 1005,
+  "username": "hod",
+  "role": "ADMIN",
+  "is_active": true,
+  "created_at": "2026-02-10T17:39:44.496861",
+  "message": "Authenticated"
+}
+
+failre
+==============
+{
+  "detail": "Invalid username or password"
+}
+
+UI
+=====
+
+login screen connect with API (http://127.0.0.1:8000/auth/login)
+    
+
+
+API
+============
+python main.py
+
